@@ -1,0 +1,26 @@
+# AEGIS — Édition A.X.I.S. (refonte)
+
+Dépôt privé, jusqu'à décision de publication par son propriétaire.
+
+Refonte française du jeu AEGIS : menus, HUD et manuel de vol en français,
+attaques spéciales uniques par armure destructrices de bâtiments, ville
+agrandie à taille réglable, vue casque, missiles guidés autofocus, voix
+A.X.I.S. et pilote, simulation blanche à vol infini.
+
+## Versions
+
+Chaque version est un fichier HTML autonome, jouable hors ligne dans un
+navigateur, dans le dossier `versions/` :
+
+- `Aegis_Axis-v23.html` à `Aegis_Axis-v41.html` : historique des versions.
+- `Aegis_Axis-v42.html` : version actuelle.
+
+Ouvrir le fichier dans Edge ou Chrome pour jouer.
+
+## Crédits et licence
+
+**AEGIS by Mnilax**
+- Dépôt d'origine : https://github.com/Mnilax/aegis
+- https://x.com/mnilax
+
+Distribué sous AEGIS Attribution License 1.0, voir le fichier `LICENSE`.
