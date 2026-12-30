@@ -2,7 +2,7 @@
 
 Dépôt privé, jusqu'à décision de publication par son propriétaire.
 
-Refonte française du jeu AEGIS : menus, HUD et manuel de vol en français,
+Refonte française du jeu AEGIS : menus, HUD et manuel de vol en français, avec de nouvelles fonctions :
 attaques spéciales uniques par armure destructrices de bâtiments, ville
 agrandie à taille réglable, vue casque, missiles guidés autofocus, voix
 A.X.I.S. et pilote, simulation blanche à vol infini.
