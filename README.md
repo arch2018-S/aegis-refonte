@@ -9,7 +9,7 @@ A.X.I.S. et pilote, simulation blanche à vol infini.
 ## téléchargement
 vous n'avez qu'à le télécharger puis à double cliquer dessus et il s'executera sur votre navigateur en hors-ligne
 
-Pour y jouer sans téléchargement https://aegis-axis-knak.zai-ai.site/ (le site est maintenu par glm)
+Pour y jouer sans téléchargement (https://arch2018-s.github.io/aegis-refonte/)
 ## Versions
 
 Chaque version est un fichier HTML autonome, jouable hors ligne dans un
