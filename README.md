@@ -12,8 +12,8 @@ A.X.I.S. et pilote, simulation blanche à vol infini.
 Chaque version est un fichier HTML autonome, jouable hors ligne dans un
 navigateur, dans le dossier `versions/` :
 
-- `Aegis_Axis-v23.html`, puis `Aegis_Axis-v37.html` à `Aegis_Axis-v42.html` : historique des versions.
-- `Aegis_Axis-v43.html` : version actuelle.
+- `Aegis_Axis-v23.html`à dernière version` : historique des versions (certaines versions n'ont pas été ajoutées pour causes de bugs ou échec de la version).
+- `Aegis_Axis-v45.html` : version actuelle.
 
 Ouvrir le fichier dans Edge ou Chrome pour jouer.
 
