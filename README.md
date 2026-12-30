@@ -7,6 +7,8 @@ attaques spéciales uniques par armure destructrices de bâtiments, ville
 agrandie à taille réglable, vue casque, missiles guidés autofocus, voix
 A.X.I.S. et pilote, simulation blanche à vol infini.
 
+## téléchargement
+vous n'avez qu'à le télécharger puis à double cliquer dessus et il s'executera sur votre navigateur
 ## Versions
 
 Chaque version est un fichier HTML autonome, jouable hors ligne dans un
