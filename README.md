@@ -1,6 +1,5 @@
 # AEGIS — Édition A.X.I.S. (refonte)
 
-Dépôt privé, jusqu'à décision de publication par son propriétaire.
 
 Refonte française du jeu AEGIS : menus, HUD et manuel de vol en français, avec de nouvelles fonctions :
 attaques spéciales uniques par armure destructrices de bâtiments, ville
@@ -8,7 +7,7 @@ agrandie à taille réglable, vue casque, missiles guidés autofocus, voix
 A.X.I.S. et pilote, simulation blanche à vol infini.
 
 ## téléchargement
-vous n'avez qu'à le télécharger puis à double cliquer dessus et il s'executera sur votre navigateur
+vous n'avez qu'à le télécharger puis à double cliquer dessus et il s'executera sur votre navigateur en hors-ligne
 ## Versions
 
 Chaque version est un fichier HTML autonome, jouable hors ligne dans un
