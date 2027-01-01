@@ -1,7 +1,6 @@
 # AEGIS — Édition A.X.I.S. (refonte)
 
 lien de présentation : (https://muse.ai/s/aegis-edition-a-x-i-s-wu7mxnxlyxsxjoxo/c5Rvn15gsElotHFqcFY7g-vVilQX3m1OoYKN-hPghs8)
-
 Refonte française du jeu AEGIS : menus, HUD et manuel de vol en français, avec de nouvelles fonctions :
 attaques spéciales uniques par armure destructrices de bâtiments, ville
 agrandie à taille réglable, vue casque, missiles guidés autofocus, voix
