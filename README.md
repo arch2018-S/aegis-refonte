@@ -17,7 +17,7 @@ Chaque version est un fichier HTML autonome, jouable hors ligne dans un
 navigateur, dans le dossier `versions/` :
 
 - `Aegis_Axis-v23.html`à dernière version` : historique des versions (certaines versions n'ont pas été ajoutées pour causes de bugs ou échec de la version).
-- `Aegis_Axis-v53.html` : version actuelle.
+- `Aegis_Axis-v56.html` : version actuelle.
 
 Ouvrir le fichier dans Edge ou Chrome pour jouer.
 
